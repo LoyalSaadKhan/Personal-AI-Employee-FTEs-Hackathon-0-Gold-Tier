@@ -1,0 +1,9 @@
+{
+  "page_id": "989823944224544",
+  "access_token": "EAALGArUltjIBROy5JSFOSRZCNGPZBbxaK1bkkH7rhkYyZCmeQP6PjXe5mfw7YPR33ZCOCSMdhn7winuDP7CYxgLnycvOaA9YStGjk8hzQSsMvnJh1zrjZAqHdTt6p4AycYp64lWEP4t8H3SgKJNOKOAYVH5jxzu8GhrWg2PdMGRNNqA4QoKCyoR8oHHzk3cY8HzDC2i5NSVyR3bNFZB8AeI9oQkOrOEzHhkuMvwmrSUkMZD",
+  "check_interval": 30,
+  "priority_keywords": ["urgent", "asap", "invoice", "payment", "pricing", "buy"],
+  "test_mode": false,
+  "use_playwright": false,
+  "_note": "Using Facebook Graph API (not Playwright). Token from Meta Business Suite."
+}

@@ -1,0 +1,41 @@
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+*.env
+credentials.json
+token.json
+*.pem
+*.key
+
+
+# Docker
+
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# Node modules (if using Node.js tools)
+node_modules/
+
+
+# Screenshots and test outputs
+*.png
+*.jpg
+*.jpeg
+*.gif
+!references/
+
+# Odoo data (if running locally)
+odoo-data/
+.filestore/

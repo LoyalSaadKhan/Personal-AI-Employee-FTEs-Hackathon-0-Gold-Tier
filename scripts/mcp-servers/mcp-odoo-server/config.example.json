@@ -1,0 +1,16 @@
+{
+  "odoo_url": "http://localhost:8069",
+  "database": "odoo_db",
+  "username": "admin",
+  "password": "admin",
+  "api_key": "YOUR_API_KEY_HERE",
+  "timeout": 30000,
+  "retry_attempts": 3,
+  "_notes": {
+    "setup": "1. Start Odoo with: docker-compose up -d (in docker/odoo folder)",
+    "access": "2. Access Odoo at: http://localhost:8069",
+    "credentials": "3. Default login: admin / admin (CHANGE IMMEDIATELY!)",
+    "api_key": "4. Generate API key: My Profile → Preferences → API Keys",
+    "password": "5. Update 'password' field after changing Odoo admin password"
+  }
+}

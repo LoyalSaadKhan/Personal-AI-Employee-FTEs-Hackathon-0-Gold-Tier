@@ -1,0 +1,461 @@
+[
+  {
+    "timestamp": "2026-03-27T12:11:18.222790",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638678,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_31096d2e_20260327_084643.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.384068",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638678,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_31096d2e_20260327_085122.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.434336",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638678,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_31096d2e_20260327_113347.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.478620",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638678,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_31096d2e_20260327_113603.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.535481",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638678,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_31096d2e_20260327_113940.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.610663",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638678,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_31096d2e_20260327_114400.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.675615",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638678,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_31096d2e_20260327_114819.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.725422",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638678,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_31096d2e_20260327_114929.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.767225",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638678,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_31096d2e_20260327_115501.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.814353",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638678,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_31096d2e_20260327_115724.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.850874",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638678,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_9e37fc82_20260327_084643.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.900794",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638678,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_9e37fc82_20260327_085122.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.950930",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638678,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_9e37fc82_20260327_113347.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.008715",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638679,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_9e37fc82_20260327_113603.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.060325",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638679,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_9e37fc82_20260327_113940.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.117308",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638679,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_9e37fc82_20260327_114400.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.175692",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638679,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_9e37fc82_20260327_114819.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.217245",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638679,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_9e37fc82_20260327_114929.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.467519",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638679,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_9e37fc82_20260327_115501.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.517645",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638679,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_9e37fc82_20260327_115724.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.565990",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638679,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_c6464c30_20260327_115823.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.608884",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638679,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_d31bd2ec_20260327_084643.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.659474",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638679,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_d31bd2ec_20260327_085122.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.717913",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638679,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_d31bd2ec_20260327_113347.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.759551",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638679,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_d31bd2ec_20260327_113603.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.817217",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638679,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_d31bd2ec_20260327_113940.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.860593",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638679,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_d31bd2ec_20260327_114400.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.916014",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638679,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_d31bd2ec_20260327_114819.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.994279",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638679,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_d31bd2ec_20260327_114929.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:20.078993",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638680,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_d31bd2ec_20260327_115501.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:20.168039",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638680,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_d31bd2ec_20260327_115724.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:11:20.210225",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774638680,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_post_5f4fc601_20260327_111724.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:21:49.326466",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774639309,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_e741140c_20260327_122134.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T12:35:51.756041",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774640151,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_07f9711e_20260327_123459.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T13:06:17.351610",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774641977,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_abe313cb_20260327_130543.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T18:43:16.742626",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774662196,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_320f22b3_20260327_184249.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T21:22:22.022800",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774671742,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_comment_147c4aaa_20260327_205253.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T21:22:22.152365",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774671742,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_07f9711e_20260327_193816.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T21:22:22.235324",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774671742,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_31096d2e_20260327_193114.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T21:22:22.268876",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774671742,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_320f22b3_20260327_193816.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T21:22:22.302080",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774671742,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_9e37fc82_20260327_193114.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T21:22:22.343629",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774671742,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_abe313cb_20260327_193816.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T21:22:22.380680",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774671742,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_c6464c30_20260327_193816.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T21:22:22.438545",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774671742,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_d31bd2ec_20260327_193114.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T21:22:22.480808",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774671742,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_e741140c_20260327_193816.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T21:22:22.538683",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774671742,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_post_5f4fc601_20260327_193816.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T21:22:22.616282",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774671742,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_post_80e1eaf7_20260327_205059.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T21:23:22.694154",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774671802,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_comment_0f37ba0e_20260327_212313.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T21:23:22.727501",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774671802,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_message_6b7a37ae_20260327_212313.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T21:25:22.846595",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774671922,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_post_4c14f5ca_20260327_212505.md",
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-27T22:59:25.837800",
+    "date": "2026-03-27",
+    "timestamp_unix": 1774677565,
+    "action_type": "item_claimed",
+    "actor": "social_agent",
+    "item": "FACEBOOK_post_e2cdf0ca_20260327_225832.md",
+    "result": "success"
+  }
+]

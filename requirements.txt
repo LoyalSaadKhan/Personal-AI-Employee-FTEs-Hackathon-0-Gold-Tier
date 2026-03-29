@@ -1,0 +1,36 @@
+# Gold Tier AI Employee - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+requests>=2.31.0
+pathlib2>=2.3.7
+
+# Google API (Gmail)
+google-api-python-client>=2.100.0
+google-auth-httplib2>=0.1.1
+google-auth-oauthlib>=1.1.0
+
+# Facebook/Meta API
+# (uses requests library)
+
+# File watching
+watchdog>=3.0.0
+
+# Playwright (browser automation)
+playwright>=1.40.0
+
+# OAuth setup
+python-dotenv>=1.0.0
+
+# Utilities
+python-dateutil>=2.8.2
+
+# Logging and metrics
+jsonlogging>=1.3
+
+# Retry and error handling
+# (built-in, no additional package needed)
+
+# Development
+pytest>=7.4.0
+pytest-cov>=4.1.0

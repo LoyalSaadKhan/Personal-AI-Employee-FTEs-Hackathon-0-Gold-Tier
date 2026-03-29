@@ -1,0 +1,18 @@
+# Environment files with secrets
+.env
+
+# Odoo configuration (may contain credentials)
+odoo-config/*.conf
+
+# Backups
+*.sql
+backup_*/
+odoo-filestore-backup/
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp

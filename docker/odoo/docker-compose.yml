@@ -1,0 +1,57 @@
+# Odoo Docker Compose - AI Employee Gold Tier
+# Start with: docker-compose up -d
+# Access at: http://localhost:8069
+
+services:
+  web:
+    image: odoo:19.0
+    container_name: ai_employee_odoo
+    restart: unless-stopped
+    depends_on:
+      - db
+    ports:
+      - "8069:8069"
+    environment:
+      - ODOO_DB_USER=odoo
+      - ODOO_DB_PASSWORD=${ODOO_DB_PASSWORD:-odoo_password_secure_123}
+      - ODOO_ADMIN_PASSWORD=${ODOO_ADMIN_PASSWORD:-master_admin_secure_456}
+    volumes:
+      - odoo-web-data:/var/lib/odoo
+      - ./odoo-config:/etc/odoo
+    networks:
+      - odoo_network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8069"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  db:
+    image: postgres:15
+    container_name: ai_employee_odoo_db
+    restart: unless-stopped
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=${ODOO_DB_PASSWORD:-odoo_password_secure_123}
+      - POSTGRES_DB=postgres
+    volumes:
+      - odoo-db-data:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    networks:
+      - odoo_network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  odoo-web-data:
+    driver: local
+  odoo-db-data:
+    driver: local
+
+networks:
+  odoo_network:
+    driver: bridge

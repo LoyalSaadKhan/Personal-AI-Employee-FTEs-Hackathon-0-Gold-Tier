@@ -1,0 +1,354 @@
+[
+  {
+    "timestamp": "2026-03-27T12:11:18.228136",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_31096d2e_20260327_084643.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_31096d2e_20260327_084643.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_31096d2e_20260327_084643.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.395954",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_31096d2e_20260327_085122.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_31096d2e_20260327_085122.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_31096d2e_20260327_085122.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.446760",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_31096d2e_20260327_113347.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_31096d2e_20260327_113347.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_31096d2e_20260327_113347.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.502321",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_31096d2e_20260327_113603.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_31096d2e_20260327_113603.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_31096d2e_20260327_113603.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.574447",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_31096d2e_20260327_113940.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_31096d2e_20260327_113940.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_31096d2e_20260327_113940.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.641488",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_31096d2e_20260327_114400.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_31096d2e_20260327_114400.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_31096d2e_20260327_114400.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.691670",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_31096d2e_20260327_114819.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_31096d2e_20260327_114819.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_31096d2e_20260327_114819.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.736793",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_31096d2e_20260327_114929.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_31096d2e_20260327_114929.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_31096d2e_20260327_114929.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.778177",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_31096d2e_20260327_115501.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_31096d2e_20260327_115501.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_31096d2e_20260327_115501.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.824388",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_31096d2e_20260327_115724.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_31096d2e_20260327_115724.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_31096d2e_20260327_115724.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.867132",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_9e37fc82_20260327_084643.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_9e37fc82_20260327_084643.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_9e37fc82_20260327_084643.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.919180",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_9e37fc82_20260327_085122.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_9e37fc82_20260327_085122.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_9e37fc82_20260327_085122.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:18.965862",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_9e37fc82_20260327_113347.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_9e37fc82_20260327_113347.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_9e37fc82_20260327_113347.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.022832",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_9e37fc82_20260327_113603.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_9e37fc82_20260327_113603.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_9e37fc82_20260327_113603.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.078677",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_9e37fc82_20260327_113940.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_9e37fc82_20260327_113940.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_9e37fc82_20260327_113940.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.136060",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_9e37fc82_20260327_114400.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_9e37fc82_20260327_114400.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_9e37fc82_20260327_114400.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.187369",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_9e37fc82_20260327_114819.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_9e37fc82_20260327_114819.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_9e37fc82_20260327_114819.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.231188",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_9e37fc82_20260327_114929.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_9e37fc82_20260327_114929.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_9e37fc82_20260327_114929.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.482625",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_9e37fc82_20260327_115501.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_9e37fc82_20260327_115501.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_9e37fc82_20260327_115501.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.533287",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_9e37fc82_20260327_115724.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_9e37fc82_20260327_115724.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_9e37fc82_20260327_115724.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.578455",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_c6464c30_20260327_115823.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_c6464c30_20260327_115823.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_c6464c30_20260327_115823.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.627103",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_d31bd2ec_20260327_084643.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_d31bd2ec_20260327_084643.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_d31bd2ec_20260327_084643.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.676471",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_d31bd2ec_20260327_085122.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_d31bd2ec_20260327_085122.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_d31bd2ec_20260327_085122.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.730797",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_d31bd2ec_20260327_113347.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_d31bd2ec_20260327_113347.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_d31bd2ec_20260327_113347.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.773326",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_d31bd2ec_20260327_113603.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_d31bd2ec_20260327_113603.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_d31bd2ec_20260327_113603.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.830224",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_d31bd2ec_20260327_113940.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_d31bd2ec_20260327_113940.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_d31bd2ec_20260327_113940.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.870811",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_d31bd2ec_20260327_114400.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_d31bd2ec_20260327_114400.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_d31bd2ec_20260327_114400.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:19.951160",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_d31bd2ec_20260327_114819.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_d31bd2ec_20260327_114819.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_d31bd2ec_20260327_114819.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:20.029826",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_d31bd2ec_20260327_114929.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_d31bd2ec_20260327_114929.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_d31bd2ec_20260327_114929.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:20.112844",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_d31bd2ec_20260327_115501.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_d31bd2ec_20260327_115501.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_d31bd2ec_20260327_115501.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:20.183190",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_d31bd2ec_20260327_115724.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_message_d31bd2ec_20260327_115724.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_message_d31bd2ec_20260327_115724.md"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:11:20.235784",
+    "date": "2026-03-27",
+    "error_type": "FileNotFoundError",
+    "error_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_post_5f4fc601_20260327_111724.md'",
+    "stack_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Jawaria Noor\\Desktop\\Personal-AI-Employee-FTEs\\Personal-AI-Employee-FTEs\\scripts\\orchestrators\\orchestrator_gold.py\", line 263, in trigger_qwen_processing\n    content = item.read_text(encoding='utf-8')\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Jawaria Noor\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Jawaria Noor\\\\Desktop\\\\Personal-AI-Employee-FTEs\\\\Personal-AI-Employee-FTEs\\\\AI_Employee_Vault\\\\Needs_Action\\\\facebook\\\\FACEBOOK_post_5f4fc601_20260327_111724.md'\n",
+    "context": {
+      "agent": "social_agent",
+      "item": "FACEBOOK_post_5f4fc601_20260327_111724.md"
+    }
+  }
+]

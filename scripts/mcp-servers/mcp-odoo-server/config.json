@@ -1,0 +1,10 @@
+{
+  "odoo_url": "http://localhost:8069",
+  "database": "odoo_db",
+  "username": "admin",
+  "password": "xyz",
+  "api_key": "",
+  "timeout": 30000,
+  "retry_attempts": 3,
+  "_note": "Using credentials provided by user - admin/xyz"
+}

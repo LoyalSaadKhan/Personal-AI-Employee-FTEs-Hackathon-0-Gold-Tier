@@ -1,0 +1,6 @@
+{
+  "page_id": "YOUR_FACEBOOK_PAGE_ID",
+  "access_token": "YOUR_FACEBOOK_ACCESS_TOKEN",
+  "check_interval": 60,
+  "priority_keywords": ["urgent", "asap", "invoice", "payment", "pricing", "buy"]
+}
